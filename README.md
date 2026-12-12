@@ -1,10 +1,9 @@
 <h1 align="center">Hi, I'm Tuncay Arda Aydın</h1>
-<p align="center">Developer • Someone who loves to build • Robotics Enthusiast</p>
+<p align="center">Embedded Systems Engineer • Someone who loves to build • Robotics Enthusiast</p>
 
 ## About me
 
-- I'm a Computer Engineering student at Üsküdar University.
-- Currently enrolled as a common core student at 42 Istanbul.
+- I'm an Embedded Systems Engineer.
 - I'm passionate about robotics, embedded systems, and autonomous technologies.
 
 ## Featured projects
