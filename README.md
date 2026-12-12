@@ -18,7 +18,7 @@
 - **[ros2_ws_robot](https://github.com/Tuncayarda/ros2_ws_robot)**: the ROS 2 workspace of a mobile robot, with nodes for the camera, motors, servo, audio, LCD, battery and Raspberry Pi Pico telemetry.
 - **[Embedded_Debug_Tool](https://github.com/Tuncayarda/Embedded_Debug_Tool)**: a Qt desktop app and NXP Kinetis K02 firmware for building timed GPIO test sequences on a PC and running them on the microcontroller over a framed UART protocol.
 
-More from 42: [push_swap](https://github.com/Tuncayarda/push_swap), [Philosophers](https://github.com/Tuncayarda/Philosophers), [MiniTalk](https://github.com/Tuncayarda/MiniTalk), [ft_printf](https://github.com/Tuncayarda/ft_printf), [Get_next_line](https://github.com/Tuncayarda/Get_next_line), [Libft](https://github.com/Tuncayarda/Libft), [CPP modules](https://github.com/Tuncayarda/CPP). Hardware: [FPGA_COURSE](https://github.com/Tuncayarda/FPGA_COURSE), [rover](https://github.com/Tuncayarda/rover).
+More from 42: [push_swap](https://github.com/Tuncayarda/push_swap), [Philosophers](https://github.com/Tuncayarda/Philosophers), [MiniTalk](https://github.com/Tuncayarda/MiniTalk), [ft_printf](https://github.com/Tuncayarda/ft_printf), [Get_next_line](https://github.com/Tuncayarda/Get_next_line), [Libft](https://github.com/Tuncayarda/Libft), [CPP modules](https://github.com/Tuncayarda/CPP). Hardware: [FPGA_COURSE](https://github.com/Tuncayarda/FPGA_COURSE).
 
 ## Tools
 
